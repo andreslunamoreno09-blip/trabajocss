@@ -1,0 +1,102 @@
+/* Fuentes */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Sidebar - siempre visible en desktop */
+.sidebar {
+    transition: transform 0.3s ease-in-out;
+}
+
+@media (min-width: 1024px) {
+    .sidebar {
+        transform: translateX(0);
+    }
+}
+
+/* Ocultar sidebar en móvil */
+@media (max-width: 1023px) {
+    .sidebar {
+        display: none;
+    }
+}
+
+/* Tarjetas de estadísticas */
+.stat-card {
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    transform: translateY(-2px);
+}
+
+/* Iconos de las tarjetas */
+.icon-box {
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover .icon-box {
+    transform: scale(1.1);
+}
+
+/* Barras de progreso */
+.progress-bar {
+    transition: width 0.5s ease-in-out;
+}
+
+/* Filas de tabla */
+.table-row {
+    transition: background-color 0.2s ease;
+}
+
+.table-row:hover {
+    background-color: #f9fafb;
+}
+
+/* Avatares */
+.avatar {
+    transition: transform 0.2s ease;
+}
+
+.table-row:hover .avatar {
+    transform: scale(1.05);
+}
+
+/* Badges */
+.badge {
+    transition: all 0.2s ease;
+}
+
+.badge:hover {
+    transform: scale(1.05);
+}
+
+/* Animación de carga para barras de progreso */
+@keyframes progressLoad {
+    from {
+        width: 0;
+    }
+}
+
+.progress-bar {
+    animation: progressLoad 1s ease-out;
+}
+
+/* Scrollbar personalizada */
+.sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 3px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
